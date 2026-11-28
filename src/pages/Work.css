@@ -543,3 +543,7 @@
     background: #17223c;
   }
 }
+/* TaskFlow Full-Stack - Professional Navy Theme */
+.work-image-wrap.fullstack {
+  background: linear-gradient(135deg, #edf1f9, #c0d0e8);
+}

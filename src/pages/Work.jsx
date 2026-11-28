@@ -17,14 +17,14 @@ const projects = [
   },
   {
     id: "02",
-    name: "LUXE",
-    category: "E-COMMERCE / FASHION",
+    name: "TaskFlow Full-Stack",
+    category: "FULL-STACK / TASK MANAGEMENT",
     description:
-      "A premium shopping experience featuring elegant product displays, modern layouts and effortless browsing.",
-    image: "/luxe-store.png",
-    tags: ["React", "E-commerce", "Responsive"],
-    theme: "luxe",
-    link: "/work/luxury-ecommerce",
+      "A full-stack task management application with React, Node.js, Express.js and PostgreSQL. Create, update, delete and manage tasks with persistent database storage.",
+    image: "/fullstack.png",
+    tags: ["React", "Node.js", "Express", "PostgreSQL"],
+    theme: "fullstack",
+    link: "/work/taskflow-fullstack",
   },
   {
     id: "03",
@@ -60,9 +60,7 @@ export default function Work() {
         </span>
 
         <div className="work-heading-row">
-          <h1>
-            Ideas into digital experiences.
-          </h1>
+          <h1>Ideas into digital experiences.</h1>
 
           <div className="work-count">
             <strong>04</strong>

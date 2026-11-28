@@ -1,3 +1,4 @@
+
 const projects = [
   {
     id: 1,
@@ -7,8 +8,7 @@ const projects = [
     description:
       "A modern client management dashboard to organize client details, track relationships and manage business activities.",
     tags: ["React", "Dashboard UI", "Client Management"],
-    image:
-      "/client-management-system.png",
+    image: "/client-management-system.png",
     year: "2026",
     path: "/work/client-management",
   },
@@ -20,9 +20,8 @@ const projects = [
     description:
       "A restaurant POS interface featuring menu categories, order management, tables and billing.",
     tags: ["React", "CSS", "POS System"],
-    image:
-        "/restaurant-pos.png" ,     
-   year: "2026",
+    image: "/restaurant-pos.png",
+    year: "2026",
     path: "/work/restaurant-pos",
   },
   {
@@ -33,22 +32,21 @@ const projects = [
     description:
       "A productivity-focused project planner to organize tasks, monitor progress and manage daily work.",
     tags: ["React", "Task Management", "Productivity"],
-    image:"/taskflow-project.png",
+    image: "/taskflow-project.png",
     year: "2026",
     path: "/work/taskflow",
   },
   {
     id: 4,
     number: "04",
-    title: "Luxury E-commerce Website",
-    category: "E-commerce",
+    title: "TaskFlow — Full-Stack",
+    category: "Full-Stack Application",
     description:
-      "A premium shopping interface with elegant product presentation and a polished, responsive layout.",
-    tags: ["React", "E-commerce", "Responsive UI"],
-    image:
-      "/luxe-store.png",    
-      year: "2026",
-    path: "/work/luxury-ecommerce",
+      "A full-stack task management application with a React frontend, Node.js and Express backend, PostgreSQL database, and REST API integration. Users can create, update, delete, and manage tasks.",
+    tags: ["React", "Node.js", "Express.js", "PostgreSQL", "REST API"],
+    image: "/taskflow-fullstack.png",
+    year: "2026",
+    path: "/work/taskflow-fullstack",
   },
 ];
 
